@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Trebuchet MS", sans-serif;
+    background-color: #f4f7f5;
+}
+header {
+    background-color: #1b4332;
+    color: #e9f5db;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid #d4a373;
+}
+header h1 {
+    font-family: "Palatino Linotype", "Book Antiqua", serif;
+    font-size: 38px;
+    margin: 10px;
+    letter-spacing: 2px;
+}
+header p {
+    font-style: italic;
+}
+nav {
+    background-color: #d8e2dc;
+    text-align: center;
+    padding: 18px;
+}
+nav a {
+    color: #1b4332;
+    text-decoration: none;
+    margin: 6px;
+    padding: 9px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+}
+nav a:hover {
+    background-color: #1b4332;
+    color: white;
+}
+.heading {
+    text-align: center;
+    font-family: "Palatino Linotype", "Book Antiqua", serif;
+    color: #1b4332;
+    font-size: 30px;
+    margin: 35px;
+}
+.food-container {
+    display: flex;
+    justify-content: space-around;
+}
+.food {
+    background-color: white;
+    width: 15%;
+    padding: 8px;
+    text-align: center;
+    border: 2px solid #95d5b2;
+    border-radius: 15px;
+}
+.food:hover {
+    border-color: #1b4332;
+    background-color: #edf6f9;
+}
+.food img {
+    width: 100%;
+    height: 140px;
+    border-radius: 10px;
+}
+.food h3 {
+    font-family: "Palatino Linotype", "Book Antiqua", serif;
+    color: #1b4332;
+    font-size: 17px;
+}
+.food p {
+    color: #bc6c25;
+    font-size: 14px;
+    font-weight: bold;
+}
+footer {
+    background-color: #1b4332;
+    color: #e9f5db;
+    text-align: right;
+    padding: 12px 25px;
+    margin-top: 40px;
+    border-top: 5px solid #d4a373;
+    font-size: 13px;
+}
